@@ -11,6 +11,13 @@
       <stm32:pack type="PARTDRV" friendlyName="w25n01gvxx" shortDesc="w25n01gvxx part driver">
         <relocation-info parent="part_drivers" layer="" element=""/>
         <compatibility>
+          <release version="2.2.1">
+            <applicable-schema schemaType="sw-configuration" schemaVersion="3.8.0"/>
+            <applicable-api-group apiType="codegen-getters">
+              <applicable-api apiType="pinoutAPI" apiVersion="1.3.0"/>
+              <applicable-api apiType="SWConfigurationAPI" apiVersion="1.11.0"/>
+            </applicable-api-group>
+          </release>
           <release version="2.2.0">
             <applicable-schema schemaType="sw-configuration" schemaVersion="3.8.0"/>
             <applicable-api-group apiType="codegen-getters">
@@ -44,6 +51,9 @@
     <changelog id="Release Notes" name="Release_Notes.html"/>
   </changelogs>
   <releases>
+    <release version="2.2.1" date="2026-10-28">
+      Refer to Release_Notes.md for release details.
+    </release>
     <release version="2.2.0" date="2026-08-24">
       Refer to Release_Notes.md for release details.
     </release>
@@ -78,9 +88,9 @@
         <command host="win">.config/gen_code.bat</command>
         <command host="linux">.config/gen_code.sh</command>
         <command host="mac">.config/gen_code.sh</command>
+        <argument>STMicroelectronics.w25n01gvxx_part_drivers.gpdsc.hbs</argument>
         <argument>w25n01gvxx_mx2codegen</argument>
         <argument>$G</argument>
-        <argument>STMicroelectronics.w25n01gvxx_part_drivers.gpdsc.hbs</argument>
         <argument mode="dry-run">--dry-run</argument>
       </exe>
       <gpdsc name="$P/STMicroelectronics.w25n01gvxx_part_drivers.gpdsc"/>
@@ -96,7 +106,7 @@
         <file category="source" name="w25n01gvxx.c"/>
       </files>
     </component>
-    <component generator="w25n01gvxx_mx2codegen" Cclass="Board Part" Cgroup="STM32CubeMX2 Config" Csub="W25N01GVXX" Cversion="1.0.0" condition="W25N01GVXX CFG Condition" maxInstances="1">
+    <component generator="w25n01gvxx_mx2codegen" Cclass="Board Part" Cgroup="STM32CubeMX2 Config" Csub="W25N01GVXX" Cversion="1.1.0" condition="W25N01GVXX CFG Condition" maxInstances="1">
       <description>W25N01GVXX STM32CubeMX2 Config</description>
       <environments>
         <environment name="STM32Cube">
